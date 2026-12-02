@@ -1,4 +1,3 @@
-
 //    Zad.1
 //    System.out.println("Ania");
 //    System.out.println("Bartek");
@@ -49,6 +48,96 @@
 //        scanner.close();
 //    }
 //}
+//Zad.6
+
+//import java.util.Scanner;
+//
+//class OdwrotnaKolejnosc {
+//    public static void main(String[] args) {
+//        Scanner scanner = new Scanner(System.in);
+//
+//        System.out.print("Podaj pierwsze slowo: ");
+//        String a = scanner.nextLine();
+//
+//        System.out.print("Podaj drugie slowo: ");
+//        String b = scanner.nextLine();
+//
+//        System.out.print("Podaj trzecie slowo: ");
+//        String c = scanner.nextLine();
+//
+//        System.out.println(c + ", " + b + ", " + a);
+//
+//        scanner.close();
+//    }
+//}
+
+//Zad.7
+
+//import java.util.Scanner;
+//
+//class LiczbaZnakow {
+//    public static void main(String[] args) {
+//        Scanner scanner = new Scanner(System.in);
+//
+//        System.out.print("Podaj slowo: ");
+//        String slowo = scanner.nextLine();
+//
+//        System.out.println("Liczba znakow: " + slowo.length());
+//
+//        scanner.close();
+//    }
+//}
+
+//Zad.8
+
+//class Dzielenie {
+//    public static void main(String[] args) {
+//
+//        int x = 5;
+//        int y = 2;
+//
+//        double wynik = (double) x / y;
+//
+//        System.out.println(wynik);
+//    }
+//}
+
+//Zad.9
+
+//import java.util.Scanner;
+//
+//class WielkieLitery {
+//    public static void main(String[] args) {
+//        Scanner scanner = new Scanner(System.in);
+//
+//        System.out.print("Podaj slowo: ");
+//        String slowo = scanner.nextLine();
+//
+//        System.out.println(slowo.toUpperCase());
+//
+//        scanner.close();
+//    }
+//}
+
+//Zad.10
+
+
+import java.util.Scanner;
+
+class PoleKola {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Podaj promien kola: ");
+        int r = scanner.nextInt();
+
+        double pole = Math.PI * r * r;
+
+        System.out.println("Pole kola wynosi: " + pole);
+
+        scanner.close();
+    }
+}
 
 
 
