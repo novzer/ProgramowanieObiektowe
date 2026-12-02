@@ -24,6 +24,7 @@
 //        scanner.close();
 //    }
 //}
+
 //Zad.2
 //import java.util.Scanner;
 //
@@ -44,6 +45,7 @@
 //        scanner.close();
 //    }
 //}
+
 //Zad.3
 //import java.util.Scanner;
 //public class Main {
@@ -64,6 +66,7 @@
 //        scanner.close();
 //    }
 //}
+
 //Zad.4
 //import java.util.Scanner;
 //public class Main {
@@ -115,6 +118,7 @@
 //        scanner.close();
 //    }
 //}
+
 //Zad.5
 //import java.util.Random;
 //import java.util.Scanner;
@@ -148,6 +152,127 @@
 //        scanner.close();
 //    }
 //}
+
 //Zad.6
+//import java.util.Scanner;
+//
+//public class Main {
+//    public static void main(String[] args) {
+//        Scanner sc = new Scanner(System.in);
+//
+//        System.out.print("Podaj znak: ");
+//        char znak = sc.next().charAt(0);
+//
+//        System.out.print("Podaj x: ");
+//        int x = sc.nextInt();
+//
+//        System.out.print("Podaj y: ");
+//        int y = sc.nextInt();
+//
+//        System.out.print("Podaj szerokość a: ");
+//        int a = sc.nextInt();
+//
+//        System.out.print("Podaj wysokość b: ");
+//        int b = sc.nextInt();
+//
+//        for (int i = 1; i < y; i++) {
+//            System.out.println();
+//        }
+//
+//        for (int i = 0; i < b; i++) {
+//            for (int j = 1; j < x; j++) {
+//                System.out.print(" ");
+//            }
+//
+//            for (int j = 0; j < a; j++) {
+//                System.out.print(znak);
+//            }
+//
+//            System.out.println();
+//        }
+//    }
+//}
 
+//Zad.7
+//import java.util.Scanner;
+//
+//public class Main {
+//    public static void main(String[] args) {
+//        Scanner sc = new Scanner(System.in);
+//
+//        System.out.print("Podaj wysokość choinki: ");
+//        int n = sc.nextInt();
+//
+//        for (int i = 1; i <= n; i++) {
+//            for (int j = 0; j < n - i; j++) {
+//                System.out.print(" ");
+//            }
+//
+//            for (int j = 0; j < 2 * i - 1; j++) {
+//                System.out.print("*");
+//            }
+//
+//            System.out.println();
+//        }
+//    }
+//}
 
+//Zad.8
+//import java.util.Scanner;
+//
+//public class Main {
+//    public static void main(String[] args) {
+//        Scanner sc = new Scanner(System.in);
+//
+//        System.out.print("Podaj liczbę: ");
+//        int n = sc.nextInt();
+//
+//        long silnia = 1;
+//
+//        for (int i = 1; i <= n; i++) {
+//            silnia *= i;
+//        }
+//
+//        System.out.println("Silnia wynosi: " + silnia);
+//    }
+//}
+
+//Zad.9
+//import java.util.Scanner;
+//
+//public class Main {
+//    public static void main(String[] args) {
+//        Scanner sc = new Scanner(System.in);
+//
+//        System.out.print("Podaj słowo: ");
+//        String slowo = sc.nextLine();
+//
+//        String odwrocone = new StringBuilder(slowo).reverse().toString();
+//
+//        if (slowo.equalsIgnoreCase(odwrocone)) {
+//            System.out.println("To słowo jest palindromem.");
+//        } else {
+//            System.out.println("To słowo nie jest palindromem.");
+//        }
+//    }
+//}
+
+//Zad.10
+public class Main {
+    public static void main(String[] args) {
+        petlaGlowna:
+        for (int i = 1; i <= 10; i++) {
+            if (i % 2 != 0) {
+                continue;
+            }
+
+            for (int j = 1; j <= 10; j++) {
+                System.out.println(j);
+
+                if (j > i) {
+                    continue petlaGlowna;
+                }
+            }
+        }
+    }
+}
