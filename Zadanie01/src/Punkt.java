@@ -13,4 +13,11 @@ public class Punkt {
         this.x=dlugosc;
         this.y=szerokosc;
     }
+
+    public void przesun(double dx, double dy) {
+        this.x += dx;
+        this.y += dy;
+    }
+
+
 }

@@ -7,5 +7,7 @@ public class Main
         double x=obj.obwod();
 
         System.out.println("Obwód prostokata: "+x);
+
+
     }
 }
